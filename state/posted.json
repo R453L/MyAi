@@ -1,11 +1,5 @@
 [
   {
-    "hash": "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "title": "Explore the Codex Security Plugin",
-    "ts": 1795213560
-  },
-  {
     "hash": "6f19d985916b00074304f377841e52a036f2b9b340bf00d9edd56a631ed20f2a",
     "link": "https://www.producthunt.com/products/tripps",
     "title": "tripps",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
     "title": "Gemini 4 Carbon is now available",
     "ts": 1795883325
+  },
+  {
+    "hash": "6404fe4f3137aa0f8345bec9d01f286680cff636acf6b5fd6a7a630792a90c86",
+    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+    "title": "The next generation of bionic hands is here—and they can feel",
+    "ts": 1795913668
   }
 ]

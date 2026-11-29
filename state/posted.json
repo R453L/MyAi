@@ -1,77 +1,5 @@
 [
   {
-    "hash": "6f19d985916b00074304f377841e52a036f2b9b340bf00d9edd56a631ed20f2a",
-    "link": "https://www.producthunt.com/products/tripps",
-    "title": "tripps",
-    "ts": 1795236137
-  },
-  {
-    "hash": "126453ed51f97a5f549882552afe1156e57d1eced3e29ee9e5be9438b2af10b5",
-    "link": "https://www.producthunt.com/products/compassos-dev",
-    "title": "Compass OS",
-    "ts": 1795236137
-  },
-  {
-    "hash": "185e37bc183cb7b9e1cfe15a6ce1c75cad0ce248692caba3e0aa02b4143e76c8",
-    "link": "https://www.producthunt.com/products/interview-coach-3",
-    "title": "Interview Coach",
-    "ts": 1795236137
-  },
-  {
-    "hash": "7ad44f990f0c53ef2e2a537716dcd0f4d19ea5c4fbcd3c1cf3877b1b8eae8965",
-    "link": "https://openai.com/index/combatting-adversarial-distillation",
-    "title": "Combatting adversarial distillation",
-    "ts": 1795295889
-  },
-  {
-    "hash": "fffdd2407285b9d31919f76be8dd6b4a902ad91768eabaab66dd84c442697a0d",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmw5MEdUWFlVTW1fVFBSc3JyR0k2SXBBbjdiU0lJZnpDM25TNzNNRUxkU254Uk1tQ3UtUlo0alhWb2R1b2FkT0dKcWJaSWtuVkNNank5YTNvaFlkT1Rrb1FMRDcwWDhoYmpGX1RxT2Z0QXZtWGgtNjVqS0xtT0ZuVFlWaS1jT0FickRtSw?oc=5",
-    "title": "‘The doom of humanity’: will the quest to make robotic hands render us obsolete? | AI (artificial intelligence) - The Guardian",
-    "ts": 1795319823
-  },
-  {
-    "hash": "89c1b5008b7af961675486e4f3aa2c2cf8fcf280afcc527a0c73d6bb46e72d75",
-    "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
-    "title": "Inkling 2 Mini",
-    "ts": 1795380957
-  },
-  {
-    "hash": "15969c90ab8fc1c8a428c62d96326d3934b88dc4ff27b67f4bac1ec89724a435",
-    "link": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-    "title": "Anthropic’s Nasdaq debut",
-    "ts": 1795380957
-  },
-  {
-    "hash": "f539fcdaf975fdb95a5bae097e6d5ad73098fb6ef262c35175e2b68cea5d0ea8",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "title": "Gemini 4 Neon",
-    "ts": 1795380957
-  },
-  {
-    "hash": "6663bdbb07465939d1ffa7348d19451798ddcb67a6c7812b72543066b5a62510",
-    "link": "https://nicolasbouliane.com/blog/death-by-ai",
-    "title": "AI is killing All About Berlin",
-    "ts": 1795380957
-  },
-  {
-    "hash": "8c9d1d1bd7692dd29f4e78362452e2469cf2566c484ff22046f585ca1668de61",
-    "link": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-    "ts": 1795380957
-  },
-  {
-    "hash": "3293eb0f037addf5466f9d97352c19b5ad398a5bf8986af2c4f0475ef4fcdcdf",
-    "link": "https://news.ycombinator.com/item?id=50583761",
-    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-    "ts": 1795380957
-  },
-  {
-    "hash": "89626dbace3abab073805ba8045870a859ae8ea08217116b3f5114d779836c03",
-    "link": "https://revscope.co/blog/search-seo-geo-2026/",
-    "title": "Google's AI answers reducing search traffic by 40%",
-    "ts": 1795380957
-  },
-  {
     "hash": "3381c1b46b2b81fa0a771b8a1f3da29d0a409d7a204fa1944649d30c79a386e2",
     "link": "https://architectlabs.com/blog/frostbite",
     "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
@@ -250,5 +178,77 @@
     "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
     "title": "The next generation of bionic hands is here—and they can feel",
     "ts": 1795913668
+  },
+  {
+    "hash": "f1db7ce98881d89015978e36136156bff2ae870452275174795039e0388b1ed2",
+    "link": "https://z.ai/blog/glm-5.4",
+    "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+    "ts": 1795989672
+  },
+  {
+    "hash": "aebfbe56731bd98a52c5ac3451e735c2673dc7f68b56294a13dd3318c1042dc1",
+    "link": "https://janlukas.blog/posts/ai-self-hosting",
+    "title": "AI made self-hosting fun again",
+    "ts": 1795989672
+  },
+  {
+    "hash": "a8f643349bc099825e7c4281661258a053a50602ae3a07542005ae4e09700b0e",
+    "link": "https://construct22.com/",
+    "title": "Group chat where your AI talks behind your back",
+    "ts": 1795989672
+  },
+  {
+    "hash": "1bfb90103b3c1d8e3d87c8f4fa689f779fc4191ffc5abac373e7e67f807bf6b2",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "ts": 1795989672
+  },
+  {
+    "hash": "9d8ef44660a0fb71a30f861a213602b3dd9225337f2bc7ce361a50e048586bf0",
+    "link": "https://news.ycombinator.com/item?id=50630809",
+    "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+    "ts": 1795989672
+  },
+  {
+    "hash": "0b35b27d1979c0f4ee533cc62a0b0467b08ed02a9963e1fabbbf153acf5e310b",
+    "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "ts": 1795989672
+  },
+  {
+    "hash": "f727c1c958452b14f533f25f7864f8f2eb327ee8546254a0e76b6de36418b565",
+    "link": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+    "title": "Tidal bans AI-generated music",
+    "ts": 1795989672
+  },
+  {
+    "hash": "c07b74d3a070b84a2664b85bf103602c13e5c868a8e6bcb83abfb0f932329e71",
+    "link": "https://diseasescuredbyai.com/",
+    "title": "Tracking Diseases Cured by AI",
+    "ts": 1795989672
+  },
+  {
+    "hash": "e2ac2e209969c35f750b80f0d81743bcb79e17295a2361da8c9948b57da343d7",
+    "link": "https://commandcode.ai/moat",
+    "title": "Moat: OpenRouter replacement",
+    "ts": 1795989672
+  },
+  {
+    "hash": "37881cc6652cee7391573b356ac3979ddaea9a70de21f21c9df6fa1975ad27a2",
+    "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+    "ts": 1795989672
+  },
+  {
+    "hash": "7985801fb22207eb67d74272796f489d3a9b691c1bfa5f85bbc62703342bb0be",
+    "link": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+    "ts": 1795989672
+  },
+  {
+    "hash": "aa1371a3feb2092561b1bee6d42eb414c01e56325381d2239ec4ac22eed5acc3",
+    "link": "https://www.kimi.ai/news/kimi-for-science-program",
+    "title": "Kimi for Science: More scientific ideas, made possible",
+    "ts": 1795989672
   }
 ]

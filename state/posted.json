@@ -1,11 +1,5 @@
 [
   {
-    "hash": "3381c1b46b2b81fa0a771b8a1f3da29d0a409d7a204fa1944649d30c79a386e2",
-    "link": "https://architectlabs.com/blog/frostbite",
-    "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-    "ts": 1795380957
-  },
-  {
     "hash": "75c02aa08a23cbf1e66c2ffdbba2463bb2e00fabdda0a4d668eca941930d2a27",
     "link": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
     "title": "Fuck Your AI Safeguards",
@@ -250,5 +244,11 @@
     "link": "https://www.kimi.ai/news/kimi-for-science-program",
     "title": "Kimi for Science: More scientific ideas, made possible",
     "ts": 1795989672
+  },
+  {
+    "hash": "89a905d5eae9fa3ef5a8af6c1b3d6471a3626169568a0058a355675d3a41557f",
+    "link": "https://openai.com/business/customer-stories/ifood",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "ts": 1795990846
   }
 ]

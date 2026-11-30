@@ -1,11 +1,5 @@
 [
   {
-    "hash": "8e7b1da91569f41ae654d89899021bec74fd940d8c874beb7320dba2170076c3",
-    "link": "https://signal.org/blog/protecting-your-privacy/",
-    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-    "ts": 1795380957
-  },
-  {
     "hash": "0d485e0dfc8d69ca83636983a47bd92cb7a424b097b2fd243ee7efc1da523a02",
     "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
     "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
@@ -250,5 +244,11 @@
     "link": "https://www.producthunt.com/products/t-scriptor",
     "title": "T-Scriptor for iPhone & iPad",
     "ts": 1796014725
+  },
+  {
+    "hash": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "People must remain in control of the future",
+    "ts": 1796071021
   }
 ]

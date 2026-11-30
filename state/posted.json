@@ -1,17 +1,5 @@
 [
   {
-    "hash": "75c02aa08a23cbf1e66c2ffdbba2463bb2e00fabdda0a4d668eca941930d2a27",
-    "link": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-    "title": "Fuck Your AI Safeguards",
-    "ts": 1795380957
-  },
-  {
-    "hash": "ab00b903e6c152288b03148162d865536b692f74e640264d310be5af4754724e",
-    "link": "https://microsoft.ai/news/microsoft-ignite-2026/",
-    "title": "Seven new models at scalable price-performance",
-    "ts": 1795380957
-  },
-  {
     "hash": "8e7b1da91569f41ae654d89899021bec74fd940d8c874beb7320dba2170076c3",
     "link": "https://signal.org/blog/protecting-your-privacy/",
     "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
@@ -250,5 +238,17 @@
     "link": "https://openai.com/business/customer-stories/ifood",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "ts": 1795990846
+  },
+  {
+    "hash": "fd1a38e7a8ccec6e12d9462b2b70d0f06bb9c337e06d1aab7870880f43f0ec20",
+    "link": "https://www.producthunt.com/products/iconjar",
+    "title": "IconJar 3",
+    "ts": 1796014725
+  },
+  {
+    "hash": "5fe026c23b18dde92a71102ffa896ad7e09254e068b3996c88989d5e4577e08b",
+    "link": "https://www.producthunt.com/products/t-scriptor",
+    "title": "T-Scriptor for iPhone & iPad",
+    "ts": 1796014725
   }
 ]

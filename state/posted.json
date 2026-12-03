@@ -1,11 +1,5 @@
 [
   {
-    "hash": "0d485e0dfc8d69ca83636983a47bd92cb7a424b097b2fd243ee7efc1da523a02",
-    "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-    "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-    "ts": 1795380957
-  },
-  {
     "hash": "ee3431af9f197f0e42bf99c06080bce3c267b9a44201bbc0294fefa6d824eda1",
     "link": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
     "title": "AI agents ask better questions than KPMG accountants in audit trial",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "title": "People must remain in control of the future",
     "ts": 1796071021
+  },
+  {
+    "hash": "cce751d54fea426686a15f33eb42ed99927a34bb22d2a137e8784ae54c08b646",
+    "link": "https://arxiv.org/abs/2612.02741",
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "ts": 1796319689
   }
 ]

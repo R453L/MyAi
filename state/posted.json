@@ -1,11 +1,5 @@
 [
   {
-    "hash": "df8a0760e59baf58668af96fffe2e641f128bea8572f10a7aa6baccb124493e4",
-    "link": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-    "title": "Google workers tell their employer not to punish schools that don't want AI",
-    "ts": 1795380957
-  },
-  {
     "hash": "b9120f9f49386fdc9963dec486a789f8aba0cc43eb5dc6a7ad9469a9d7929af9",
     "link": "https://thedataexchange.media/pete-warden-moonshine/",
     "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/qwen4",
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "ts": 1796378558
+  },
+  {
+    "hash": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "ts": 1796414617
   }
 ]

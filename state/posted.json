@@ -1,29 +1,5 @@
 [
   {
-    "hash": "ee3431af9f197f0e42bf99c06080bce3c267b9a44201bbc0294fefa6d824eda1",
-    "link": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-    "title": "AI agents ask better questions than KPMG accountants in audit trial",
-    "ts": 1795380957
-  },
-  {
-    "hash": "5fb2adb0a1f12f7b3992786899c7bab6edc732a7d24584fc6f8bc5d7985f2ed4",
-    "link": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-    "title": "MAI Code 2 and Code 2 Flash",
-    "ts": 1795380957
-  },
-  {
-    "hash": "1ed525b777a52b12b89e104750e4fc3a315188fefe7ccb95fbd7298d6a85927a",
-    "link": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-    "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-    "ts": 1795380957
-  },
-  {
-    "hash": "52f6bc9a43b3606d3a017786cb62ffc7a7c614e673e196f0232e907124c03544",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-    "title": "Genie 4 is now available",
-    "ts": 1795380957
-  },
-  {
     "hash": "df8a0760e59baf58668af96fffe2e641f128bea8572f10a7aa6baccb124493e4",
     "link": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
     "title": "Google workers tell their employer not to punish schools that don't want AI",
@@ -250,5 +226,29 @@
     "link": "https://arxiv.org/abs/2612.02741",
     "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
     "ts": 1796319689
+  },
+  {
+    "hash": "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "ts": 1796378558
+  },
+  {
+    "hash": "d2e96cf5331f34fd9b3c618bd34f4ef3f4e611d9ea5b9b7f4d70ae9a16f9bc16",
+    "link": "https://machinelearningmastery.com/sandboxing-ai-agent-code-execution-in-python-containers-microvms-and-beyond/",
+    "title": "Sandboxing AI Agent Code Execution in Python: Containers, MicroVMs and Beyond",
+    "ts": 1796378558
+  },
+  {
+    "hash": "10167a7cf2e9e9a1f988e7c656f1c6d76a6466c21fb1f3a184d448e8b37373ff",
+    "link": "https://machinelearningmastery.com/serving-scikit-llm-pipelines-as-rest-apis-with-fastapi/",
+    "title": "Serving Scikit-LLM Pipelines as REST APIs with FastAPI",
+    "ts": 1796378558
+  },
+  {
+    "hash": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+    "link": "https://huggingface.co/blog/qwen4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "ts": 1796378558
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "99be0c0a7e074380d1a5d6cdb0953a68d68217eb3d8f50443a74e9d288a8cea0",
-    "link": "https://openai.com/index/managing-frontier-ai-risk",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "ts": 1795382637
-  },
-  {
     "hash": "8d2dca2c7be0b2ac149db0aae202efaa7f136751963b2ac551514f9f39c46f41",
     "link": "https://www.producthunt.com/products/webless",
     "title": "Webless Agents",
@@ -250,5 +244,11 @@
     "link": "https://www.producthunt.com/products/mozilla-ai",
     "title": "Otari by Mozilla AI",
     "ts": 1796447167
+  },
+  {
+    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "ts": 1796488886
   }
 ]

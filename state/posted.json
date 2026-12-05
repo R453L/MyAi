@@ -1,23 +1,5 @@
 [
   {
-    "hash": "b9120f9f49386fdc9963dec486a789f8aba0cc43eb5dc6a7ad9469a9d7929af9",
-    "link": "https://thedataexchange.media/pete-warden-moonshine/",
-    "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-    "ts": 1795380957
-  },
-  {
-    "hash": "b9d1c9e9c4cc8c6bd95a9938a8e997f40281fbecbb7054cda3a782090cd65cee",
-    "link": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-    "title": "Data Processing Incidents on Inference Providers",
-    "ts": 1795380957
-  },
-  {
-    "hash": "6ca6a1ab86c20b30438819689672bb0930600ee0b724f0cab596c264d27e6cd0",
-    "link": "https://www.scmp.com/tech/big-tech/article/3374774/baidu-xiaomi-ceos-warn-growing-gap-between-ai-hype-and-returns",
-    "title": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
-    "ts": 1795380957
-  },
-  {
     "hash": "99be0c0a7e074380d1a5d6cdb0953a68d68217eb3d8f50443a74e9d288a8cea0",
     "link": "https://openai.com/index/managing-frontier-ai-risk",
     "title": "Managing frontier AI risk: From training to deployment",
@@ -250,5 +232,23 @@
     "link": "https://openai.com/business/customer-stories/intuit",
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "ts": 1796414617
+  },
+  {
+    "hash": "2cb2c83cb9ebd7e00d78048138e3c4b3b15f7cf0f45ec7a278fe732e3b1d6dab",
+    "link": "https://www.producthunt.com/products/mikama-for-stripe",
+    "title": "Mikama for Stripe",
+    "ts": 1796447167
+  },
+  {
+    "hash": "69bed0014b61ffa1f9eb46e68b7038145b4581ea31801cb22d5b9cecb7f2676a",
+    "link": "https://www.producthunt.com/products/laravel-framework",
+    "title": "Laravel Go",
+    "ts": 1796447167
+  },
+  {
+    "hash": "dae67b82fdae3d50e4e557bf643a9b27334e9a1f9bc69138249fd6e36e4b50b8",
+    "link": "https://www.producthunt.com/products/mozilla-ai",
+    "title": "Otari by Mozilla AI",
+    "ts": 1796447167
   }
 ]

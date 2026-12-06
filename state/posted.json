@@ -1,11 +1,5 @@
 [
   {
-    "hash": "8d2dca2c7be0b2ac149db0aae202efaa7f136751963b2ac551514f9f39c46f41",
-    "link": "https://www.producthunt.com/products/webless",
-    "title": "Webless Agents",
-    "ts": 1795408694
-  },
-  {
     "hash": "aa5c6626a6f9e4d003b2e9bdcf5f717044bd9e6b4e301a78590423457fda4a0f",
     "link": "https://www.producthunt.com/products/creavit-studio",
     "title": "Creavit Studio 4.0",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "ts": 1796488886
+  },
+  {
+    "hash": "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "title": "Building for two complementary modes of AI work",
+    "ts": 1796520024
   }
 ]

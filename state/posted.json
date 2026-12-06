@@ -1,11 +1,5 @@
 [
   {
-    "hash": "6d8eb3bcd497222db1584f1aa2993835a109f04276471f75e3d9dbc836822f75",
-    "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "title": "Gemini 4 Carbon is now available",
-    "ts": 1795883325
-  },
-  {
     "hash": "6404fe4f3137aa0f8345bec9d01f286680cff636acf6b5fd6a7a630792a90c86",
     "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
     "title": "The next generation of bionic hands is here—and they can feel",
@@ -250,5 +244,11 @@
     "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
     "ts": 1796595322
+  },
+  {
+    "hash": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "ts": 1796596305
   }
 ]

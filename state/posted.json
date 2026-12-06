@@ -1,83 +1,5 @@
 [
   {
-    "hash": "aa5c6626a6f9e4d003b2e9bdcf5f717044bd9e6b4e301a78590423457fda4a0f",
-    "link": "https://www.producthunt.com/products/creavit-studio",
-    "title": "Creavit Studio 4.0",
-    "ts": 1795408694
-  },
-  {
-    "hash": "5e548699040500dad84b6eb57dae9b86a0b2db59e5d61c684a611ab09e612347",
-    "link": "https://www.producthunt.com/products/mockreel",
-    "title": "Mockreel",
-    "ts": 1795408694
-  },
-  {
-    "hash": "8c1854f784a023ca0465f342786ad5f8d5da56a3273aa53bfe9ee72aee239f4b",
-    "link": "https://arxiv.org/abs/2611.26942",
-    "title": "CodeReviewBench: An Automated Benchmark for Evaluating the Software Factory",
-    "ts": 1795462773
-  },
-  {
-    "hash": "d29185cf3f97a7b1d024061550381567d38db6009a5a14a784c2208d40fd70ea",
-    "link": "https://www.producthunt.com/products/tesla",
-    "title": "Tesla Self-Driving V15",
-    "ts": 1795494661
-  },
-  {
-    "hash": "8edf310cbf9c0577d1442636c4cd5696451a55aa7623a070868aa93a2865a400",
-    "link": "https://www.producthunt.com/products/gauth-ai-course",
-    "title": "Gauth Personal Study Agent",
-    "ts": 1795494661
-  },
-  {
-    "hash": "c7a410ad3b8628097c7278673e6a34ddff7e2c0f2dee6f72d49256797258779d",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "ts": 1795547496
-  },
-  {
-    "hash": "ba04202ccacdf3a83e4eff1490f089f83f209911a279b207309c448df724fe07",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN3M5NVlhTFR3T1hHeGpDeGNXQjVCQnEtWG1DS2JmUmVrUlR4QUpPZGloN1pXam9RSTJvSy1rRUpRZEl1OTFaMXJ1MVZ4Skt0ejE2TEVra1ZjUUUtWnJjLUZ0ZGF5ajlvMWI3LVBXTVBTd0tPbDE2UDdwZEtWbHRWUlY2U25ZcFhxcEE?oc=5",
-    "title": "DOJ’s New Super Intelligence Task Force Signals More Coordinated AI Enforcement - JD Supra",
-    "ts": 1795576463
-  },
-  {
-    "hash": "7758c04a629331bf96383fb7f46e256dce8c50dc19007956b18ca6b429d0aeb8",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "title": "Searching for distant planets with Astra",
-    "ts": 1795650755
-  },
-  {
-    "hash": "7e757af485340b5175ace169173007b99243ad58761064047a658359450f8d35",
-    "link": "https://www.producthunt.com/products/canva",
-    "title": "Canva MCP",
-    "ts": 1795672331
-  },
-  {
-    "hash": "833534b672b8daa32acea1a5287042b791e6b060346eb3c7ba1affd8abb3fd3c",
-    "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "ts": 1795715873
-  },
-  {
-    "hash": "bb94a13627a186100b7a6ede7173b69cfb9c925b94f5e75454b1e0c5107b16ba",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblQzX1JlcEFMN0YtNkdEME5pVGk4MnF4T0tYSXI5TVZ0UkYtQjZscnU2VjdMTG8xaVhpV0s2eWdNaFlsMVVCTkY5V2d4VjNOWU1MVng4TkZDVW41SFZ1T1dOVEF4LWh0WG92YXlfNHdQN1NCaXFzQkFuSEUwV25oQ1VURHg4enFKLU9hRHZEc0pYUnFsbDVMRUpOdmJmNUhkZVlod1BmemZmd0RnWlhJT05R?oc=5",
-    "title": "Expert advises caution with personal data when using AI to shop on Black Friday - WBAY",
-    "ts": 1795746702
-  },
-  {
-    "hash": "9342dbf934e428aa00c16520441f258a949ccd62bcb28471deb475c04ce3c227",
-    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "ts": 1795823349
-  },
-  {
-    "hash": "05ca3e77b86ce14128a9432c6987eafe3d43c620597ca5b1e6cf0ccf81f9a739",
-    "link": "https://www.producthunt.com/products/chickytutor",
-    "title": "ChickyTutor",
-    "ts": 1795843556
-  },
-  {
     "hash": "6d8eb3bcd497222db1584f1aa2993835a109f04276471f75e3d9dbc836822f75",
     "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
     "title": "Gemini 4 Carbon is now available",
@@ -250,5 +172,83 @@
     "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "title": "Building for two complementary modes of AI work",
     "ts": 1796520024
+  },
+  {
+    "hash": "dde71b2b998076dbf8fd4d160d4d50dc62e8a5ed46c75b9c53a410d36ab48575",
+    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "title": "Qwen4-35B-A3B",
+    "ts": 1796595322
+  },
+  {
+    "hash": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
+    "link": "https://an.dywa.ng/ecc.html",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "ts": 1796595322
+  },
+  {
+    "hash": "fb95ee7170184a9610a2b0dee32a2301a8dbd923ca172d0359cee4352f23ee25",
+    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "ts": 1796595322
+  },
+  {
+    "hash": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
+    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "title": "The end of freelance web development",
+    "ts": 1796595322
+  },
+  {
+    "hash": "9b1494fde5c4d1ea0f110cdb89a01372f1270916fc23e1213f194d9600d4c500",
+    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "ts": 1796595322
+  },
+  {
+    "hash": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
+    "link": "https://www.crowdgpt.net/",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "ts": 1796595322
+  },
+  {
+    "hash": "77f0a2d39efdb16cb5c6065efa38eb39bf4d5674082d120233aafc49ef1839d2",
+    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "ts": 1796595322
+  },
+  {
+    "hash": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
+    "link": "https://www.hetzner.com/ai/inference-api/",
+    "title": "Hetzner Inference API",
+    "ts": 1796595322
+  },
+  {
+    "hash": "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
+    "link": "https://mistral.ai/products/vibe/",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "ts": 1796595322
+  },
+  {
+    "hash": "b9d0b66290adde397cbdcc136da4f8437735205756a230385e6bb8516997c70f",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "ts": 1796595322
+  },
+  {
+    "hash": "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "ts": 1796595322
+  },
+  {
+    "hash": "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
+    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "ts": 1796595322
+  },
+  {
+    "hash": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
+    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "ts": 1796595322
   }
 ]

@@ -1,23 +1,5 @@
 [
   {
-    "hash": "6404fe4f3137aa0f8345bec9d01f286680cff636acf6b5fd6a7a630792a90c86",
-    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-    "title": "The next generation of bionic hands is here—and they can feel",
-    "ts": 1795913668
-  },
-  {
-    "hash": "f1db7ce98881d89015978e36136156bff2ae870452275174795039e0388b1ed2",
-    "link": "https://z.ai/blog/glm-5.4",
-    "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-    "ts": 1795989672
-  },
-  {
-    "hash": "aebfbe56731bd98a52c5ac3451e735c2673dc7f68b56294a13dd3318c1042dc1",
-    "link": "https://janlukas.blog/posts/ai-self-hosting",
-    "title": "AI made self-hosting fun again",
-    "ts": 1795989672
-  },
-  {
     "hash": "a8f643349bc099825e7c4281661258a053a50602ae3a07542005ae4e09700b0e",
     "link": "https://construct22.com/",
     "title": "Group chat where your AI talks behind your back",
@@ -250,5 +232,23 @@
     "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "ts": 1796596305
+  },
+  {
+    "hash": "a9194449ed18edaf0ca2c21d2395cc20b9e5b1cd0fe350e7bd458ea3de3e15f3",
+    "link": "https://www.producthunt.com/products/ultramock",
+    "title": "Ultramock",
+    "ts": 1796619883
+  },
+  {
+    "hash": "123bfc23b838ae803e55eb6ffc93ddf33cbcb327d806dea01ac26d74d5846151",
+    "link": "https://www.producthunt.com/products/tixsight",
+    "title": "TixSight",
+    "ts": 1796619883
+  },
+  {
+    "hash": "8f77782f2fdc94c45cc5e3bcab4abbaff5e625b0859937060aa915caee859dd2",
+    "link": "https://www.producthunt.com/products/mirasim",
+    "title": "Mira",
+    "ts": 1796619883
   }
 ]

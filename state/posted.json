@@ -1,11 +1,5 @@
 [
   {
-    "hash": "a8f643349bc099825e7c4281661258a053a50602ae3a07542005ae4e09700b0e",
-    "link": "https://construct22.com/",
-    "title": "Group chat where your AI talks behind your back",
-    "ts": 1795989672
-  },
-  {
     "hash": "1bfb90103b3c1d8e3d87c8f4fa689f779fc4191ffc5abac373e7e67f807bf6b2",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
     "title": "The New York Times warns photographers not to update Photoshop over AI features",
@@ -250,5 +244,11 @@
     "link": "https://www.producthunt.com/products/mirasim",
     "title": "Mira",
     "ts": 1796619883
+  },
+  {
+    "hash": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants",
+    "ts": 1796769933
   }
 ]

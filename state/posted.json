@@ -1,11 +1,5 @@
 [
   {
-    "hash": "1bfb90103b3c1d8e3d87c8f4fa689f779fc4191ffc5abac373e7e67f807bf6b2",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-    "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "ts": 1795989672
-  },
-  {
     "hash": "9d8ef44660a0fb71a30f861a213602b3dd9225337f2bc7ce361a50e048586bf0",
     "link": "https://news.ycombinator.com/item?id=50630809",
     "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/expanding-ai-access-california-government",
     "title": "Expanding AI access for California’s public servants",
     "ts": 1796769933
+  },
+  {
+    "hash": "0120d7b10525c15a1d22eadd0511ece36cf9c853094b4b302437638c505d22af",
+    "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
+    "title": "Building an MCP Client in Python from Scratch",
+    "ts": 1796804862
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "9d8ef44660a0fb71a30f861a213602b3dd9225337f2bc7ce361a50e048586bf0",
-    "link": "https://news.ycombinator.com/item?id=50630809",
-    "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-    "ts": 1795989672
-  },
-  {
     "hash": "0b35b27d1979c0f4ee533cc62a0b0467b08ed02a9963e1fabbbf153acf5e310b",
     "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
     "title": "Building an MCP Client in Python from Scratch",
     "ts": 1796804862
+  },
+  {
+    "hash": "40d99fd0cb8c670b1831023d83c462c02655f628b0e400df12d69eccbd14e722",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
+    "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
+    "ts": 1796867732
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "0b35b27d1979c0f4ee533cc62a0b0467b08ed02a9963e1fabbbf153acf5e310b",
-    "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "ts": 1795989672
-  },
-  {
     "hash": "f727c1c958452b14f533f25f7864f8f2eb327ee8546254a0e76b6de36418b565",
     "link": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
     "title": "Tidal bans AI-generated music",
@@ -250,5 +244,11 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
     "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
     "ts": 1796867732
+  },
+  {
+    "hash": "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "ts": 1796929328
   }
 ]

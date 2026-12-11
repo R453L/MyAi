@@ -1,23 +1,5 @@
 [
   {
-    "hash": "f727c1c958452b14f533f25f7864f8f2eb327ee8546254a0e76b6de36418b565",
-    "link": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-    "title": "Tidal bans AI-generated music",
-    "ts": 1795989672
-  },
-  {
-    "hash": "c07b74d3a070b84a2664b85bf103602c13e5c868a8e6bcb83abfb0f932329e71",
-    "link": "https://diseasescuredbyai.com/",
-    "title": "Tracking Diseases Cured by AI",
-    "ts": 1795989672
-  },
-  {
-    "hash": "e2ac2e209969c35f750b80f0d81743bcb79e17295a2361da8c9948b57da343d7",
-    "link": "https://commandcode.ai/moat",
-    "title": "Moat: OpenRouter replacement",
-    "ts": 1795989672
-  },
-  {
     "hash": "37881cc6652cee7391573b356ac3979ddaea9a70de21f21c9df6fa1975ad27a2",
     "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
     "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -250,5 +232,23 @@
     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "ts": 1796929328
+  },
+  {
+    "hash": "9d345b9f0b5772c6a1602b473b25a2b21755fff5ae5629d6df258640fa76533c",
+    "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
+    "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+    "ts": 1796982891
+  },
+  {
+    "hash": "f4b1bcdf62d3197984a68e2d2cb4a9f607b7a4397d9147a8f2b9504fc8babe6b",
+    "link": "https://machinelearningmastery.com/kv-cache-memory-management/",
+    "title": "KV Cache Memory Management",
+    "ts": 1796982891
+  },
+  {
+    "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
+    "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+    "title": "LLM Inference Engineering Roadmap",
+    "ts": 1796982891
   }
 ]

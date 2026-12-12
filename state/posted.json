@@ -1,17 +1,5 @@
 [
   {
-    "hash": "37881cc6652cee7391573b356ac3979ddaea9a70de21f21c9df6fa1975ad27a2",
-    "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "ts": 1795989672
-  },
-  {
-    "hash": "7985801fb22207eb67d74272796f489d3a9b691c1bfa5f85bbc62703342bb0be",
-    "link": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-    "ts": 1795989672
-  },
-  {
     "hash": "aa1371a3feb2092561b1bee6d42eb414c01e56325381d2239ec4ac22eed5acc3",
     "link": "https://www.kimi.ai/news/kimi-for-science-program",
     "title": "Kimi for Science: More scientific ideas, made possible",
@@ -250,5 +238,17 @@
     "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
     "title": "LLM Inference Engineering Roadmap",
     "ts": 1796982891
+  },
+  {
+    "hash": "a46918d3e3745bc9f043c50c9d9f98154b3fb39ee4f200ce35325c7f3bd48b65",
+    "link": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
+    "title": "Solar Mini 4.5 by Upstage",
+    "ts": 1797050623
+  },
+  {
+    "hash": "e5d7fe526f2bbce52697faf378295ed506d0494e40d62c8864d0dececba58ebe",
+    "link": "https://www.producthunt.com/products/exa-ai",
+    "title": "Exa 3.1",
+    "ts": 1797050623
   }
 ]

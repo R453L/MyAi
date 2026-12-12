@@ -1,11 +1,5 @@
 [
   {
-    "hash": "aa1371a3feb2092561b1bee6d42eb414c01e56325381d2239ec4ac22eed5acc3",
-    "link": "https://www.kimi.ai/news/kimi-for-science-program",
-    "title": "Kimi for Science: More scientific ideas, made possible",
-    "ts": 1795989672
-  },
-  {
     "hash": "89a905d5eae9fa3ef5a8af6c1b3d6471a3626169568a0058a355675d3a41557f",
     "link": "https://openai.com/business/customer-stories/ifood",
     "title": "How iFood scales coding agents across 15,000 repositories",
@@ -250,5 +244,11 @@
     "link": "https://www.producthunt.com/products/exa-ai",
     "title": "Exa 3.1",
     "ts": 1797050623
+  },
+  {
+    "hash": "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "title": "Reconstructing molecular structures with AI",
+    "ts": 1797118169
   }
 ]

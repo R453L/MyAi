@@ -1,47 +1,5 @@
 [
   {
-    "hash": "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "ts": 1796378558
-  },
-  {
-    "hash": "d2e96cf5331f34fd9b3c618bd34f4ef3f4e611d9ea5b9b7f4d70ae9a16f9bc16",
-    "link": "https://machinelearningmastery.com/sandboxing-ai-agent-code-execution-in-python-containers-microvms-and-beyond/",
-    "title": "Sandboxing AI Agent Code Execution in Python: Containers, MicroVMs and Beyond",
-    "ts": 1796378558
-  },
-  {
-    "hash": "10167a7cf2e9e9a1f988e7c656f1c6d76a6466c21fb1f3a184d448e8b37373ff",
-    "link": "https://machinelearningmastery.com/serving-scikit-llm-pipelines-as-rest-apis-with-fastapi/",
-    "title": "Serving Scikit-LLM Pipelines as REST APIs with FastAPI",
-    "ts": 1796378558
-  },
-  {
-    "hash": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
-    "link": "https://huggingface.co/blog/qwen4",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "ts": 1796378558
-  },
-  {
-    "hash": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "ts": 1796414617
-  },
-  {
-    "hash": "2cb2c83cb9ebd7e00d78048138e3c4b3b15f7cf0f45ec7a278fe732e3b1d6dab",
-    "link": "https://www.producthunt.com/products/mikama-for-stripe",
-    "title": "Mikama for Stripe",
-    "ts": 1796447167
-  },
-  {
-    "hash": "69bed0014b61ffa1f9eb46e68b7038145b4581ea31801cb22d5b9cecb7f2676a",
-    "link": "https://www.producthunt.com/products/laravel-framework",
-    "title": "Laravel Go",
-    "ts": 1796447167
-  },
-  {
     "hash": "dae67b82fdae3d50e4e557bf643a9b27334e9a1f9bc69138249fd6e36e4b50b8",
     "link": "https://www.producthunt.com/products/mozilla-ai",
     "title": "Otari by Mozilla AI",
@@ -250,5 +208,47 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZFVrOV93cUoyTVFOc0puU2VqaEMtVVdZTU1tdmVmQkV1RUF4b19ORTNnZ2VKN21ON0NnSGI5X2VQWW5UVHBicDF2S25kSFYyLUFOSnQ1cm5PZE9NNG5JTVdKOEZ1TjFKT3Y0RFp1YnBpNWhweGlOZTdRY013NVBFQ3RMQ0VJZG1EVVNlWHNydl9nN1NtQTl0Wm9oWnRTX1NWaWxCMGhqamdldnk4alltRi13Y0c3c1VoWmRLWWQwS3BaU2VzSjNZcTl4S3laRXMzbzNhSFNhTQ?oc=5",
     "title": "How is artificial intelligence affecting the Tennessee economy? - WBIR",
     "ts": 1797216724
+  },
+  {
+    "hash": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
+    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "ts": 1797226017
+  },
+  {
+    "hash": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
+    "link": "https://openface.co/",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "ts": 1797226017
+  },
+  {
+    "hash": "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad",
+    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "ts": 1797226017
+  },
+  {
+    "hash": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+    "link": "https://weightspacelabs.ai/theta/",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "ts": 1797226017
+  },
+  {
+    "hash": "cb97825bf01ead3857b74187d5bb453b1adf977e821556b7f467cfbc934a732d",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Gemini Transcribe 1",
+    "ts": 1797226017
+  },
+  {
+    "hash": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
+    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "ts": 1797226017
+  },
+  {
+    "hash": "1dd8ffe7dda5de2be5a671e767947e129fa3418ca9cd3f986648d292887f0344",
+    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "ts": 1797226017
   }
 ]

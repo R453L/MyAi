@@ -1,11 +1,5 @@
 [
   {
-    "hash": "cce751d54fea426686a15f33eb42ed99927a34bb22d2a137e8784ae54c08b646",
-    "link": "https://arxiv.org/abs/2612.02741",
-    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-    "ts": 1796319689
-  },
-  {
     "hash": "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1",
     "link": "https://huggingface.co/blog/video-trainium3",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "title": "Training the next Olmo with Google Cloud TPUs",
     "ts": 1797158573
+  },
+  {
+    "hash": "253a94a0b4ebc01ef40e9aeacb165547d35f046d8ce961486b78ab551602c1a5",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZFVrOV93cUoyTVFOc0puU2VqaEMtVVdZTU1tdmVmQkV1RUF4b19ORTNnZ2VKN21ON0NnSGI5X2VQWW5UVHBicDF2S25kSFYyLUFOSnQ1cm5PZE9NNG5JTVdKOEZ1TjFKT3Y0RFp1YnBpNWhweGlOZTdRY013NVBFQ3RMQ0VJZG1EVVNlWHNydl9nN1NtQTl0Wm9oWnRTX1NWaWxCMGhqamdldnk4alltRi13Y0c3c1VoWmRLWWQwS3BaU2VzSjNZcTl4S3laRXMzbzNhSFNhTQ?oc=5",
+    "title": "How is artificial intelligence affecting the Tennessee economy? - WBIR",
+    "ts": 1797216724
   }
 ]

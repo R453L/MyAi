@@ -1,11 +1,5 @@
 [
   {
-    "hash": "dae67b82fdae3d50e4e557bf643a9b27334e9a1f9bc69138249fd6e36e4b50b8",
-    "link": "https://www.producthunt.com/products/mozilla-ai",
-    "title": "Otari by Mozilla AI",
-    "ts": 1796447167
-  },
-  {
     "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -250,5 +244,11 @@
     "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
     "ts": 1797226017
+  },
+  {
+    "hash": "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "ts": 1797279090
   }
 ]

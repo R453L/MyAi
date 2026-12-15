@@ -1,11 +1,5 @@
 [
   {
-    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "ts": 1796488886
-  },
-  {
     "hash": "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
     "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "title": "Building for two complementary modes of AI work",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "ts": 1797279090
+  },
+  {
+    "hash": "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "ts": 1797355926
   }
 ]

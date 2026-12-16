@@ -1,11 +1,5 @@
 [
   {
-    "hash": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
-    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-    "title": "The end of freelance web development",
-    "ts": 1796595322
-  },
-  {
     "hash": "9b1494fde5c4d1ea0f110cdb89a01372f1270916fc23e1213f194d9600d4c500",
     "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/",
     "title": "The Complete Guide to Embedding Models for Machine Learning",
     "ts": 1797411731
+  },
+  {
+    "hash": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "ts": 1797453460
   }
 ]

@@ -1,29 +1,5 @@
 [
   {
-    "hash": "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
-    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "title": "Building for two complementary modes of AI work",
-    "ts": 1796520024
-  },
-  {
-    "hash": "dde71b2b998076dbf8fd4d160d4d50dc62e8a5ed46c75b9c53a410d36ab48575",
-    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "title": "Qwen4-35B-A3B",
-    "ts": 1796595322
-  },
-  {
-    "hash": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
-    "link": "https://an.dywa.ng/ecc.html",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "ts": 1796595322
-  },
-  {
-    "hash": "fb95ee7170184a9610a2b0dee32a2301a8dbd923ca172d0359cee4352f23ee25",
-    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "title": "Making open-source models reliable research assistants for mathematicians",
-    "ts": 1796595322
-  },
-  {
     "hash": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
     "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
     "title": "The end of freelance web development",
@@ -250,5 +226,29 @@
     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "ts": 1797355926
+  },
+  {
+    "hash": "074639b695f92c182a8910071a3bbac202ae340e8b22358caa39146e174c4f53",
+    "link": "https://machinelearningmastery.com/graph-rag-for-enterprise-documents-building-a-knowledge-graph-from-pdfs-wikis-and-databases/",
+    "title": "Graph-RAG for Enterprise Documents: Building a Knowledge Graph from PDFs, Wikis, and Databases",
+    "ts": 1797411731
+  },
+  {
+    "hash": "10167a7cf2e9e9a1f988e7c656f1c6d76a6466c21fb1f3a184d448e8b37373ff",
+    "link": "https://machinelearningmastery.com/serving-scikit-llm-pipelines-as-rest-apis-with-fastapi/",
+    "title": "Serving Scikit-LLM Pipelines as REST APIs with FastAPI",
+    "ts": 1797411731
+  },
+  {
+    "hash": "30268a55689d723b7cd25921029cfde6c718e141cc32881cecdc2ed94490ce7b",
+    "link": "https://machinelearningmastery.com/activation-kv-cache-and-floating-point-quantization/",
+    "title": "Activation and Floating-Point Quantization",
+    "ts": 1797411731
+  },
+  {
+    "hash": "109159220860afde2e5059bc71d96d61464e53f99ddd6ced6fe4a2c4f0cee328",
+    "link": "https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/",
+    "title": "The Complete Guide to Embedding Models for Machine Learning",
+    "ts": 1797411731
   }
 ]

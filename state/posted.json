@@ -1,11 +1,5 @@
 [
   {
-    "hash": "9b1494fde5c4d1ea0f110cdb89a01372f1270916fc23e1213f194d9600d4c500",
-    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "ts": 1796595322
-  },
-  {
     "hash": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
     "link": "https://www.crowdgpt.net/",
     "title": "CrowdGPT – A Collaboratively Trained AI",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "title": "How Meesho lets AI clear low-risk pull requests",
     "ts": 1797453460
+  },
+  {
+    "hash": "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "ts": 1797479502
   }
 ]

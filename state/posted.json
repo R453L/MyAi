@@ -1,11 +1,5 @@
 [
   {
-    "hash": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
-    "link": "https://www.hetzner.com/ai/inference-api/",
-    "title": "Hetzner Inference API",
-    "ts": 1796595322
-  },
-  {
     "hash": "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
     "link": "https://mistral.ai/products/vibe/",
     "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
     "ts": 1797528505
+  },
+  {
+    "hash": "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "ts": 1797549352
   }
 ]

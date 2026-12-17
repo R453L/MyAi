@@ -1,11 +1,5 @@
 [
   {
-    "hash": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
-    "link": "https://www.crowdgpt.net/",
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "ts": 1796595322
-  },
-  {
     "hash": "77f0a2d39efdb16cb5c6065efa38eb39bf4d5674082d120233aafc49ef1839d2",
     "link": "https://github.com/MiniMax-AI/MiniMax-M4",
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
@@ -250,5 +244,11 @@
     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "title": "Bots have taken over the internet. The data confirms it",
     "ts": 1797479502
+  },
+  {
+    "hash": "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad",
+    "link": "https://huggingface.co/blog/phonon-15-languages",
+    "title": "Phonon TTS now speaks 15 languages",
+    "ts": 1797504462
   }
 ]

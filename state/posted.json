@@ -1,11 +1,5 @@
 [
   {
-    "hash": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "ts": 1796596305
-  },
-  {
     "hash": "a9194449ed18edaf0ca2c21d2395cc20b9e5b1cd0fe350e7bd458ea3de3e15f3",
     "link": "https://www.producthunt.com/products/ultramock",
     "title": "Ultramock",
@@ -250,5 +244,11 @@
     "link": "https://arxiv.org/abs/2612.27260",
     "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
     "ts": 1797613523
+  },
+  {
+    "hash": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "ts": 1797635677
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
-    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "ts": 1796595322
-  },
-  {
     "hash": "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
     "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/the-complete-guide-to-llm-evaluation/",
     "title": "The Complete Guide to LLM Evaluation",
     "ts": 1797588692
+  },
+  {
+    "hash": "0821b05e47a56ed761dcfb35d515bb89cb3ba624b0f7c76c3fd76eaad96b8b76",
+    "link": "https://arxiv.org/abs/2612.27260",
+    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+    "ts": 1797613523
   }
 ]

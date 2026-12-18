@@ -1,23 +1,5 @@
 [
   {
-    "hash": "b9d0b66290adde397cbdcc136da4f8437735205756a230385e6bb8516997c70f",
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "ts": 1796595322
-  },
-  {
-    "hash": "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
-    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "ts": 1796595322
-  },
-  {
-    "hash": "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
-    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "ts": 1796595322
-  },
-  {
     "hash": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
     "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
@@ -250,5 +232,23 @@
     "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
     "title": "The Download: Teaching robots to move and the AI clone economy",
     "ts": 1797563256
+  },
+  {
+    "hash": "d7fc303dd8df5c002d1f2897fac50672433187a5c596124d9e405a0691fc57ff",
+    "link": "https://machinelearningmastery.com/what-are-diffusion-language-models-and-why-are-they-different-from-gpt/",
+    "title": "What Are Diffusion Language Models, and Why Are They Different From GPT?",
+    "ts": 1797588692
+  },
+  {
+    "hash": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "ts": 1797588692
+  },
+  {
+    "hash": "5ba4e1691b1b8044f93c6b40de0000b0d0303967785ec46849a94ba158afe5df",
+    "link": "https://machinelearningmastery.com/the-complete-guide-to-llm-evaluation/",
+    "title": "The Complete Guide to LLM Evaluation",
+    "ts": 1797588692
   }
 ]

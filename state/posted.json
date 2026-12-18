@@ -1,11 +1,5 @@
 [
   {
-    "hash": "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
-    "link": "https://mistral.ai/products/vibe/",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "ts": 1796595322
-  },
-  {
     "hash": "b9d0b66290adde397cbdcc136da4f8437735205756a230385e6bb8516997c70f",
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "title": "Code-driven AI illustrations are more useful than images from image models",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/business/customer-stories/mixi-codex",
     "title": "How teams across MIXI build software with Codex",
     "ts": 1797549352
+  },
+  {
+    "hash": "9e10593572c267f35dd4072165e812b126d566b9163059f99cfd02467bf15db3",
+    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "ts": 1797563256
   }
 ]

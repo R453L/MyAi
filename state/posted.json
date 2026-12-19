@@ -1,11 +1,5 @@
 [
   {
-    "hash": "40d99fd0cb8c670b1831023d83c462c02655f628b0e400df12d69eccbd14e722",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
-    "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
-    "ts": 1796867732
-  },
-  {
     "hash": "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd",
     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "ts": 1797697037
+  },
+  {
+    "hash": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "ts": 1797720000
   }
 ]

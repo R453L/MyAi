@@ -1,23 +1,5 @@
 [
   {
-    "hash": "123bfc23b838ae803e55eb6ffc93ddf33cbcb327d806dea01ac26d74d5846151",
-    "link": "https://www.producthunt.com/products/tixsight",
-    "title": "TixSight",
-    "ts": 1796619883
-  },
-  {
-    "hash": "8f77782f2fdc94c45cc5e3bcab4abbaff5e625b0859937060aa915caee859dd2",
-    "link": "https://www.producthunt.com/products/mirasim",
-    "title": "Mira",
-    "ts": 1796619883
-  },
-  {
-    "hash": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "title": "Expanding AI access for California’s public servants",
-    "ts": 1796769933
-  },
-  {
     "hash": "0120d7b10525c15a1d22eadd0511ece36cf9c853094b4b302437638c505d22af",
     "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
     "title": "Building an MCP Client in Python from Scratch",
@@ -250,5 +232,23 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
     "title": "York Students Explore Readiness for Artificial Intelligence - York College",
     "ts": 1797649250
+  },
+  {
+    "hash": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "ts": 1797673502
+  },
+  {
+    "hash": "68e34c4262bc126add80757806d92369c4d2b04827f24ff4153b3a61e29cc401",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "ts": 1797673502
+  },
+  {
+    "hash": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "ts": 1797673502
   }
 ]

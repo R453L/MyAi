@@ -1,11 +1,5 @@
 [
   {
-    "hash": "a9194449ed18edaf0ca2c21d2395cc20b9e5b1cd0fe350e7bd458ea3de3e15f3",
-    "link": "https://www.producthunt.com/products/ultramock",
-    "title": "Ultramock",
-    "ts": 1796619883
-  },
-  {
     "hash": "123bfc23b838ae803e55eb6ffc93ddf33cbcb327d806dea01ac26d74d5846151",
     "link": "https://www.producthunt.com/products/tixsight",
     "title": "TixSight",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/how-we-built-intelligent-ui",
     "title": "How we built Intelligent UI in ChatGPT",
     "ts": 1797635677
+  },
+  {
+    "hash": "7b00a72f305e25ce6969e4a5a342653a73aac6f64aa5a81d395a24d2dffce2d0",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
+    "title": "York Students Explore Readiness for Artificial Intelligence - York College",
+    "ts": 1797649250
   }
 ]

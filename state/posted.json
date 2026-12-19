@@ -1,11 +1,5 @@
 [
   {
-    "hash": "0120d7b10525c15a1d22eadd0511ece36cf9c853094b4b302437638c505d22af",
-    "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
-    "title": "Building an MCP Client in Python from Scratch",
-    "ts": 1796804862
-  },
-  {
     "hash": "40d99fd0cb8c670b1831023d83c462c02655f628b0e400df12d69eccbd14e722",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
     "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/tokenizers-v1-release",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "ts": 1797673502
+  },
+  {
+    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "ts": 1797697037
   }
 ]

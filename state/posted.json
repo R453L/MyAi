@@ -1,11 +1,5 @@
 [
   {
-    "hash": "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "ts": 1796929328
-  },
-  {
     "hash": "9d345b9f0b5772c6a1602b473b25a2b21755fff5ae5629d6df258640fa76533c",
     "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
     "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/market-beyond-your-means",
     "title": "Market beyond your means",
     "ts": 1797720000
+  },
+  {
+    "hash": "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "ts": 1797734755
   }
 ]

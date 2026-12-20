@@ -1,11 +1,5 @@
 [
   {
-    "hash": "109159220860afde2e5059bc71d96d61464e53f99ddd6ced6fe4a2c4f0cee328",
-    "link": "https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/",
-    "title": "The Complete Guide to Embedding Models for Machine Learning",
-    "ts": 1797411731
-  },
-  {
     "hash": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
     "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "title": "How Meesho lets AI clear low-risk pull requests",
@@ -250,5 +244,11 @@
     "link": "https://wisdomtable.ai/",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "ts": 1797793587
+  },
+  {
+    "hash": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "ts": 1797807457
   }
 ]

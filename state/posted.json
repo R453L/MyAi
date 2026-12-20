@@ -1,35 +1,5 @@
 [
   {
-    "hash": "9d345b9f0b5772c6a1602b473b25a2b21755fff5ae5629d6df258640fa76533c",
-    "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
-    "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
-    "ts": 1796982891
-  },
-  {
-    "hash": "f4b1bcdf62d3197984a68e2d2cb4a9f607b7a4397d9147a8f2b9504fc8babe6b",
-    "link": "https://machinelearningmastery.com/kv-cache-memory-management/",
-    "title": "KV Cache Memory Management",
-    "ts": 1796982891
-  },
-  {
-    "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
-    "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
-    "title": "LLM Inference Engineering Roadmap",
-    "ts": 1796982891
-  },
-  {
-    "hash": "a46918d3e3745bc9f043c50c9d9f98154b3fb39ee4f200ce35325c7f3bd48b65",
-    "link": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
-    "title": "Solar Mini 4.5 by Upstage",
-    "ts": 1797050623
-  },
-  {
-    "hash": "e5d7fe526f2bbce52697faf378295ed506d0494e40d62c8864d0dececba58ebe",
-    "link": "https://www.producthunt.com/products/exa-ai",
-    "title": "Exa 3.1",
-    "ts": 1797050623
-  },
-  {
     "hash": "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
     "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "title": "Reconstructing molecular structures with AI",
@@ -250,5 +220,35 @@
     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "ts": 1797734755
+  },
+  {
+    "hash": "1a4080aa3c5732e06483cab8075b6a3b7aaaf02f667575bb173999b884f97fb2",
+    "link": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
+    "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+    "ts": 1797760302
+  },
+  {
+    "hash": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "ts": 1797760302
+  },
+  {
+    "hash": "0f7c0be5805befe80ddb2dc405b134930effd25db84a152c7f9b9c9042c5d8e7",
+    "link": "https://machinelearningmastery.com/parallelism-for-inference/",
+    "title": "Parallelism for Inference",
+    "ts": 1797760302
+  },
+  {
+    "hash": "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "ts": 1797760302
+  },
+  {
+    "hash": "550d57a7ba3fcf5ae42679322ba0ef2ffe9d417f21c28277606032d2788b09cc",
+    "link": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
+    "title": "Multi-Model Serving, Routing, and Adapters",
+    "ts": 1797760302
   }
 ]

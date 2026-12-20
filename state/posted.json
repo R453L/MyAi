@@ -1,107 +1,5 @@
 [
   {
-    "hash": "83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "ts": 1797158573
-  },
-  {
-    "hash": "5ada27e93c730285cde0ff8bca58fd81dab8644fd05a6e79a80a7f992bd263cc",
-    "link": "https://machinelearningmastery.com/long-context-inference/",
-    "title": "Long-Context Inference",
-    "ts": 1797158573
-  },
-  {
-    "hash": "3b106f9eec1f6acdaa18c62f5cf88ec8eb168b827a188e8ec78279da21fd87be",
-    "link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
-    "title": "Anatomy of an LLM Serving Engine",
-    "ts": 1797158573
-  },
-  {
-    "hash": "33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "ts": 1797158573
-  },
-  {
-    "hash": "253a94a0b4ebc01ef40e9aeacb165547d35f046d8ce961486b78ab551602c1a5",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZFVrOV93cUoyTVFOc0puU2VqaEMtVVdZTU1tdmVmQkV1RUF4b19ORTNnZ2VKN21ON0NnSGI5X2VQWW5UVHBicDF2S25kSFYyLUFOSnQ1cm5PZE9NNG5JTVdKOEZ1TjFKT3Y0RFp1YnBpNWhweGlOZTdRY013NVBFQ3RMQ0VJZG1EVVNlWHNydl9nN1NtQTl0Wm9oWnRTX1NWaWxCMGhqamdldnk4alltRi13Y0c3c1VoWmRLWWQwS3BaU2VzSjNZcTl4S3laRXMzbzNhSFNhTQ?oc=5",
-    "title": "How is artificial intelligence affecting the Tennessee economy? - WBIR",
-    "ts": 1797216724
-  },
-  {
-    "hash": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
-    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "ts": 1797226017
-  },
-  {
-    "hash": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
-    "link": "https://openface.co/",
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "ts": 1797226017
-  },
-  {
-    "hash": "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad",
-    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "ts": 1797226017
-  },
-  {
-    "hash": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
-    "link": "https://weightspacelabs.ai/theta/",
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "ts": 1797226017
-  },
-  {
-    "hash": "cb97825bf01ead3857b74187d5bb453b1adf977e821556b7f467cfbc934a732d",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "title": "Gemini Transcribe 1",
-    "ts": 1797226017
-  },
-  {
-    "hash": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
-    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "ts": 1797226017
-  },
-  {
-    "hash": "1dd8ffe7dda5de2be5a671e767947e129fa3418ca9cd3f986648d292887f0344",
-    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "ts": 1797226017
-  },
-  {
-    "hash": "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "ts": 1797279090
-  },
-  {
-    "hash": "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "ts": 1797355926
-  },
-  {
-    "hash": "074639b695f92c182a8910071a3bbac202ae340e8b22358caa39146e174c4f53",
-    "link": "https://machinelearningmastery.com/graph-rag-for-enterprise-documents-building-a-knowledge-graph-from-pdfs-wikis-and-databases/",
-    "title": "Graph-RAG for Enterprise Documents: Building a Knowledge Graph from PDFs, Wikis, and Databases",
-    "ts": 1797411731
-  },
-  {
-    "hash": "10167a7cf2e9e9a1f988e7c656f1c6d76a6466c21fb1f3a184d448e8b37373ff",
-    "link": "https://machinelearningmastery.com/serving-scikit-llm-pipelines-as-rest-apis-with-fastapi/",
-    "title": "Serving Scikit-LLM Pipelines as REST APIs with FastAPI",
-    "ts": 1797411731
-  },
-  {
-    "hash": "30268a55689d723b7cd25921029cfde6c718e141cc32881cecdc2ed94490ce7b",
-    "link": "https://machinelearningmastery.com/activation-kv-cache-and-floating-point-quantization/",
-    "title": "Activation and Floating-Point Quantization",
-    "ts": 1797411731
-  },
-  {
     "hash": "109159220860afde2e5059bc71d96d61464e53f99ddd6ced6fe4a2c4f0cee328",
     "link": "https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/",
     "title": "The Complete Guide to Embedding Models for Machine Learning",
@@ -250,5 +148,107 @@
     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "title": "Easing power grid congestion",
     "ts": 1797784356
+  },
+  {
+    "hash": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
+    "link": "https://news.ycombinator.com/item?id=50927980",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "ts": 1797793587
+  },
+  {
+    "hash": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "ts": 1797793587
+  },
+  {
+    "hash": "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5 Nano and Flash",
+    "ts": 1797793587
+  },
+  {
+    "hash": "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
+    "link": "https://blog.comma.ai/openpilot1.0/",
+    "title": "openpilot 1.0",
+    "ts": 1797793587
+  },
+  {
+    "hash": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "ts": 1797793587
+  },
+  {
+    "hash": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Expanding our safeguards on AI research",
+    "ts": 1797793587
+  },
+  {
+    "hash": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
+    "link": "https://news.ycombinator.com/item?id=50933107",
+    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "ts": 1797793587
+  },
+  {
+    "hash": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Gemini Titanium",
+    "ts": 1797793587
+  },
+  {
+    "hash": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
+    "link": "https://news.ycombinator.com/item?id=50906074",
+    "title": "Ask HN: How do I stop getting dumber",
+    "ts": 1797793587
+  },
+  {
+    "hash": "76b5e6c25a21ec2bba334e2021226afaa1257dfd4250c92d14a5ab17c5ea93c0",
+    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "title": "AI undermines decades of research on effective problem solving",
+    "ts": 1797793587
+  },
+  {
+    "hash": "aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
+    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "ts": 1797793587
+  },
+  {
+    "hash": "9c626afa46de07342fead8e364d9c23104a4e24b819b7fd9936d9a8bad10dafd",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "title": "Gemini Decision 2",
+    "ts": 1797793587
+  },
+  {
+    "hash": "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
+    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+    "ts": 1797793587
+  },
+  {
+    "hash": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+    "link": "https://www.allstate.com/serviceupdate",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "ts": 1797793587
+  },
+  {
+    "hash": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "title": "Lies, damned lies, and AI benchmarks",
+    "ts": 1797793587
+  },
+  {
+    "hash": "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "ts": 1797793587
+  },
+  {
+    "hash": "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
+    "link": "https://wisdomtable.ai/",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "ts": 1797793587
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "title": "Reconstructing molecular structures with AI",
-    "ts": 1797118169
-  },
-  {
     "hash": "83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641",
     "link": "https://huggingface.co/blog/qvac/transcribepsy2",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
     "title": "Multi-Model Serving, Routing, and Adapters",
     "ts": 1797760302
+  },
+  {
+    "hash": "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "Easing power grid congestion",
+    "ts": 1797784356
   }
 ]

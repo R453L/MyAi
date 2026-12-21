@@ -1,35 +1,5 @@
 [
   {
-    "hash": "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "title": "Bots have taken over the internet. The data confirms it",
-    "ts": 1797479502
-  },
-  {
-    "hash": "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "title": "Phonon TTS now speaks 15 languages",
-    "ts": 1797504462
-  },
-  {
-    "hash": "454c1a6080b4d980ec7bd0eae85b0dc33ff1605f839f4891d57905f9c925a342",
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "ts": 1797528505
-  },
-  {
-    "hash": "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
-    "title": "How teams across MIXI build software with Codex",
-    "ts": 1797549352
-  },
-  {
-    "hash": "9e10593572c267f35dd4072165e812b126d566b9163059f99cfd02467bf15db3",
-    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "ts": 1797563256
-  },
-  {
     "hash": "d7fc303dd8df5c002d1f2897fac50672433187a5c596124d9e405a0691fc57ff",
     "link": "https://machinelearningmastery.com/what-are-diffusion-language-models-and-why-are-they-different-from-gpt/",
     "title": "What Are Diffusion Language Models, and Why Are They Different From GPT?",
@@ -250,5 +220,35 @@
     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "ts": 1797822134
+  },
+  {
+    "hash": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "ts": 1797852422
+  },
+  {
+    "hash": "0120d7b10525c15a1d22eadd0511ece36cf9c853094b4b302437638c505d22af",
+    "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
+    "title": "Building an MCP Client in Python from Scratch",
+    "ts": 1797852422
+  },
+  {
+    "hash": "e4c00fa66d5b73a9422a12db0053ec6633def7a1737ff1186ac39858e8932b60",
+    "link": "https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/",
+    "title": "Build a Lightweight LLM Evaluation Harness in Python",
+    "ts": 1797852422
+  },
+  {
+    "hash": "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "ts": 1797852422
+  },
+  {
+    "hash": "3b106f9eec1f6acdaa18c62f5cf88ec8eb168b827a188e8ec78279da21fd87be",
+    "link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
+    "title": "Anatomy of an LLM Serving Engine",
+    "ts": 1797852422
   }
 ]

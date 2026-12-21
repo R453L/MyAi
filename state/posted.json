@@ -1,11 +1,5 @@
 [
   {
-    "hash": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "ts": 1797453460
-  },
-  {
     "hash": "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "title": "Bots have taken over the internet. The data confirms it",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/the-judgement-bubble",
     "title": "The judgement bubble",
     "ts": 1797807457
+  },
+  {
+    "hash": "f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "ts": 1797822134
   }
 ]

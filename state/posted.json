@@ -1,11 +1,5 @@
 [
   {
-    "hash": "d7fc303dd8df5c002d1f2897fac50672433187a5c596124d9e405a0691fc57ff",
-    "link": "https://machinelearningmastery.com/what-are-diffusion-language-models-and-why-are-they-different-from-gpt/",
-    "title": "What Are Diffusion Language Models, and Why Are They Different From GPT?",
-    "ts": 1797588692
-  },
-  {
     "hash": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
     "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
     "title": "Anatomy of an LLM Serving Engine",
     "ts": 1797852422
+  },
+  {
+    "hash": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "ts": 1797885308
   }
 ]

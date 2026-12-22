@@ -1,11 +1,5 @@
 [
   {
-    "hash": "0821b05e47a56ed761dcfb35d515bb89cb3ba624b0f7c76c3fd76eaad96b8b76",
-    "link": "https://arxiv.org/abs/2612.27260",
-    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-    "ts": 1797613523
-  },
-  {
     "hash": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
     "link": "https://openai.com/index/how-we-built-intelligent-ui",
     "title": "How we built Intelligent UI in ChatGPT",
@@ -250,5 +244,11 @@
     "link": "https://www.producthunt.com/products/raycast",
     "title": "Raycast Agents",
     "ts": 1797914843
+  },
+  {
+    "hash": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "ts": 1797975211
   }
 ]

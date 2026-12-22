@@ -1,17 +1,5 @@
 [
   {
-    "hash": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "ts": 1797588692
-  },
-  {
-    "hash": "5ba4e1691b1b8044f93c6b40de0000b0d0303967785ec46849a94ba158afe5df",
-    "link": "https://machinelearningmastery.com/the-complete-guide-to-llm-evaluation/",
-    "title": "The Complete Guide to LLM Evaluation",
-    "ts": 1797588692
-  },
-  {
     "hash": "0821b05e47a56ed761dcfb35d515bb89cb3ba624b0f7c76c3fd76eaad96b8b76",
     "link": "https://arxiv.org/abs/2612.27260",
     "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -250,5 +238,17 @@
     "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "title": "How Brex is testing Daybreak to speed up security reviews",
     "ts": 1797885308
+  },
+  {
+    "hash": "582c97c97744f1b8c61a5d2152cb23bda13e8436ee606ec53f593389ec2bb82e",
+    "link": "https://www.producthunt.com/products/descript",
+    "title": "Descript Expand Frame & Erase",
+    "ts": 1797914843
+  },
+  {
+    "hash": "3ef772314c74a45a4791fee1027312517c9a6a8c500e9826edb81bf0a6284425",
+    "link": "https://www.producthunt.com/products/raycast",
+    "title": "Raycast Agents",
+    "ts": 1797914843
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "ts": 1797697037
-  },
-  {
     "hash": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
     "link": "https://openai.com/index/market-beyond-your-means",
     "title": "Market beyond your means",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "ts": 1798050234
+  },
+  {
+    "hash": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
+    "link": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "ts": 1798070071
   }
 ]

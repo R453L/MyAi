@@ -1,11 +1,5 @@
 [
   {
-    "hash": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "ts": 1797635677
-  },
-  {
     "hash": "7b00a72f305e25ce6969e4a5a342653a73aac6f64aa5a81d395a24d2dffce2d0",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
     "title": "York Students Explore Readiness for Artificial Intelligence - York College",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/human-oversight-of-ai-research",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "ts": 1797975211
+  },
+  {
+    "hash": "b05d5c30734a26258296ef548ec2f098b51d1472bc8e48346cd1989107421463",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
+    "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
+    "ts": 1797998235
   }
 ]

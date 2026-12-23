@@ -1,11 +1,5 @@
 [
   {
-    "hash": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "ts": 1797673502
-  },
-  {
     "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
     "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
     "ts": 1798023977
+  },
+  {
+    "hash": "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "ts": 1798050234
   }
 ]

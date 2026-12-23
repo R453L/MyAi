@@ -1,23 +1,5 @@
 [
   {
-    "hash": "7b00a72f305e25ce6969e4a5a342653a73aac6f64aa5a81d395a24d2dffce2d0",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-    "title": "York Students Explore Readiness for Artificial Intelligence - York College",
-    "ts": 1797649250
-  },
-  {
-    "hash": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "ts": 1797673502
-  },
-  {
-    "hash": "68e34c4262bc126add80757806d92369c4d2b04827f24ff4153b3a61e29cc401",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "ts": 1797673502
-  },
-  {
     "hash": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
     "link": "https://huggingface.co/blog/tokenizers-v1-release",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -250,5 +232,23 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
     "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
     "ts": 1797998235
+  },
+  {
+    "hash": "455f3f7bf5148451386f83dce95292590bf5baa52fcc24452562bc3d783e7419",
+    "link": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
+    "title": "Disaggregated Prefill and Decode",
+    "ts": 1798023977
+  },
+  {
+    "hash": "4cb6fdcf8e83cd8334b18026fd1333a2a48236bc5cb18480ae7b5c74ef8fd967",
+    "link": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
+    "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
+    "ts": 1798023977
+  },
+  {
+    "hash": "6ea0db48146f494f496d3a16439513530cc930c30deab0eaa0ff290d33baa48b",
+    "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
+    "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+    "ts": 1798023977
   }
 ]

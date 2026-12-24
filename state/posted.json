@@ -1,35 +1,5 @@
 [
   {
-    "hash": "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "ts": 1797734755
-  },
-  {
-    "hash": "1a4080aa3c5732e06483cab8075b6a3b7aaaf02f667575bb173999b884f97fb2",
-    "link": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
-    "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
-    "ts": 1797760302
-  },
-  {
-    "hash": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "ts": 1797760302
-  },
-  {
-    "hash": "0f7c0be5805befe80ddb2dc405b134930effd25db84a152c7f9b9c9042c5d8e7",
-    "link": "https://machinelearningmastery.com/parallelism-for-inference/",
-    "title": "Parallelism for Inference",
-    "ts": 1797760302
-  },
-  {
-    "hash": "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1",
-    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "ts": 1797760302
-  },
-  {
     "hash": "550d57a7ba3fcf5ae42679322ba0ef2ffe9d417f21c28277606032d2788b09cc",
     "link": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
     "title": "Multi-Model Serving, Routing, and Adapters",
@@ -250,5 +220,35 @@
     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
     "title": "See the data behind our investigation of deaths at the border",
     "ts": 1798085055
+  },
+  {
+    "hash": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "ts": 1798110923
+  },
+  {
+    "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
+    "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+    "title": "LLM Inference Engineering Roadmap",
+    "ts": 1798110923
+  },
+  {
+    "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "ts": 1798110923
+  },
+  {
+    "hash": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "ts": 1798110923
+  },
+  {
+    "hash": "9d345b9f0b5772c6a1602b473b25a2b21755fff5ae5629d6df258640fa76533c",
+    "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
+    "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+    "ts": 1798110923
   }
 ]

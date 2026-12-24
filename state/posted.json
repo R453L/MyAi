@@ -1,11 +1,5 @@
 [
   {
-    "hash": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
-    "link": "https://openai.com/index/market-beyond-your-means",
-    "title": "Market beyond your means",
-    "ts": 1797720000
-  },
-  {
     "hash": "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/voyager",
     "title": "Introducing OpenAI Voyager",
     "ts": 1798070071
+  },
+  {
+    "hash": "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "title": "See the data behind our investigation of deaths at the border",
+    "ts": 1798085055
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "550d57a7ba3fcf5ae42679322ba0ef2ffe9d417f21c28277606032d2788b09cc",
-    "link": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
-    "title": "Multi-Model Serving, Routing, and Adapters",
-    "ts": 1797760302
-  },
-  {
     "hash": "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630",
     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "title": "Easing power grid congestion",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
     "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
     "ts": 1798110923
+  },
+  {
+    "hash": "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "ts": 1798135696
   }
 ]

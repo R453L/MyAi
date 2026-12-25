@@ -1,29 +1,5 @@
 [
   {
-    "hash": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
-    "link": "https://news.ycombinator.com/item?id=50968353",
-    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "ts": 1797793587
-  },
-  {
-    "hash": "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa",
-    "link": "https://mistral.ai/news/mistral-5/",
-    "title": "Mistral 5 Nano and Flash",
-    "ts": 1797793587
-  },
-  {
-    "hash": "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
-    "link": "https://blog.comma.ai/openpilot1.0/",
-    "title": "openpilot 1.0",
-    "ts": 1797793587
-  },
-  {
-    "hash": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-    "link": "https://opencode.ai/changelog/v2.6.0",
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "ts": 1797793587
-  },
-  {
     "hash": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "title": "Expanding our safeguards on AI research",
@@ -250,5 +226,29 @@
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "ts": 1798170477
+  },
+  {
+    "hash": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "ts": 1798197300
+  },
+  {
+    "hash": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "ts": 1798197300
+  },
+  {
+    "hash": "f1351119253ae1871f986bb5ecd31ef6186f4cb9ea65b78ab23353721cb8bea1",
+    "link": "https://machinelearningmastery.com/continuous-batching-and-scheduling/",
+    "title": "Continuous Batching and Scheduling: An Introduction",
+    "ts": 1798197300
+  },
+  {
+    "hash": "9925f86878cd25f4169150a1a1534543e649fa6e482ce582f79b336c3559cd1b",
+    "link": "https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/",
+    "title": "Building a Multi-Agent Verification Loop in Python with Small Open Models",
+    "ts": 1798197300
   }
 ]

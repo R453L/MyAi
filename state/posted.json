@@ -1,11 +1,5 @@
 [
   {
-    "hash": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
-    "link": "https://news.ycombinator.com/item?id=50933107",
-    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-    "ts": 1797793587
-  },
-  {
     "hash": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "title": "Gemini Titanium",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "title": "Accurate, robust transcription for real-world audio",
     "ts": 1798221777
+  },
+  {
+    "hash": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "ts": 1798241906
   }
 ]

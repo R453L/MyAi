@@ -1,11 +1,5 @@
 [
   {
-    "hash": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
-    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "title": "Expanding our safeguards on AI research",
-    "ts": 1797793587
-  },
-  {
     "hash": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
     "link": "https://news.ycombinator.com/item?id=50933107",
     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/",
     "title": "Building a Multi-Agent Verification Loop in Python with Small Open Models",
     "ts": 1798197300
+  },
+  {
+    "hash": "6aa30f785d4a7dc835918b75c1c0fb940fb24d0bdb3ca071cf7adb1b34845dcf",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "ts": 1798221777
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
-    "link": "https://news.ycombinator.com/item?id=50927980",
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "ts": 1797793587
-  },
-  {
     "hash": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/introducing-gpt-live-1-2",
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
     "ts": 1798156256
+  },
+  {
+    "hash": "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "ts": 1798170477
   }
 ]

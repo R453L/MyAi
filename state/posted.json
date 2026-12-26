@@ -1,23 +1,5 @@
 [
   {
-    "hash": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
-    "link": "https://news.ycombinator.com/item?id=50906074",
-    "title": "Ask HN: How do I stop getting dumber",
-    "ts": 1797793587
-  },
-  {
-    "hash": "76b5e6c25a21ec2bba334e2021226afaa1257dfd4250c92d14a5ab17c5ea93c0",
-    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "title": "AI undermines decades of research on effective problem solving",
-    "ts": 1797793587
-  },
-  {
-    "hash": "aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
-    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "ts": 1797793587
-  },
-  {
     "hash": "9c626afa46de07342fead8e364d9c23104a4e24b819b7fd9936d9a8bad10dafd",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "title": "Gemini Decision 2",
@@ -250,5 +232,23 @@
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "ts": 1798256722
+  },
+  {
+    "hash": "68e34c4262bc126add80757806d92369c4d2b04827f24ff4153b3a61e29cc401",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "ts": 1798281819
+  },
+  {
+    "hash": "59ae28b0d5aa82f6b0dc392946beaefc05f65928d7b6c2db1251a966766dcc5b",
+    "link": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/",
+    "title": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
+    "ts": 1798281819
+  },
+  {
+    "hash": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "ts": 1798281819
   }
 ]

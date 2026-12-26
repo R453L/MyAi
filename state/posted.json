@@ -1,11 +1,5 @@
 [
   {
-    "hash": "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
-    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-    "ts": 1797793587
-  },
-  {
     "hash": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
     "link": "https://www.allstate.com/serviceupdate",
     "title": "Allstate has been attacked almost continuously by AI tools",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "ts": 1798304784
+  },
+  {
+    "hash": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "ts": 1798326859
   }
 ]

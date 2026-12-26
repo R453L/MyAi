@@ -1,11 +1,5 @@
 [
   {
-    "hash": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "title": "Gemini Titanium",
-    "ts": 1797793587
-  },
-  {
     "hash": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
     "link": "https://news.ycombinator.com/item?id=50906074",
     "title": "Ask HN: How do I stop getting dumber",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "ts": 1798241906
+  },
+  {
+    "hash": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "ts": 1798256722
   }
 ]

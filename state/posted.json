@@ -1,11 +1,5 @@
 [
   {
-    "hash": "9c626afa46de07342fead8e364d9c23104a4e24b819b7fd9936d9a8bad10dafd",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "title": "Gemini Decision 2",
-    "ts": 1797793587
-  },
-  {
     "hash": "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
     "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
     "title": "Are radiologists out of a job? I tested 8 AI models to find out",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "ts": 1798281819
+  },
+  {
+    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "ts": 1798304784
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "455f3f7bf5148451386f83dce95292590bf5baa52fcc24452562bc3d783e7419",
-    "link": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
-    "title": "Disaggregated Prefill and Decode",
-    "ts": 1798023977
-  },
-  {
     "hash": "4cb6fdcf8e83cd8334b18026fd1333a2a48236bc5cb18480ae7b5c74ef8fd967",
     "link": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
     "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
@@ -250,5 +244,11 @@
     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
     "ts": 1798399586
+  },
+  {
+    "hash": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "ts": 1798413832
   }
 ]

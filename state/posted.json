@@ -1,11 +1,5 @@
 [
   {
-    "hash": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
-    "link": "https://www.allstate.com/serviceupdate",
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "ts": 1797793587
-  },
-  {
     "hash": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
     "link": "https://hamel.dev/blog/posts/benchmarks/",
     "title": "Lies, damned lies, and AI benchmarks",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "ts": 1798326859
+  },
+  {
+    "hash": "1cc0345fc45a9f5e190ffebd9bf8149c78f331be49354ae798cb669205dc2ab6",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "ts": 1798341531
   }
 ]

@@ -1,23 +1,5 @@
 [
   {
-    "hash": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
-    "link": "https://hamel.dev/blog/posts/benchmarks/",
-    "title": "Lies, damned lies, and AI benchmarks",
-    "ts": 1797793587
-  },
-  {
-    "hash": "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
-    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "title": "AI attack tools are making margin calls on tech debt",
-    "ts": 1797793587
-  },
-  {
-    "hash": "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
-    "link": "https://wisdomtable.ai/",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "ts": 1797793587
-  },
-  {
     "hash": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
     "link": "https://openai.com/index/the-judgement-bubble",
     "title": "The judgement bubble",
@@ -250,5 +232,23 @@
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "ts": 1798341531
+  },
+  {
+    "hash": "2841d113c2486c0aff2cd4e7f5011d741e6fd93b8afe844b769c45b8c9622d52",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "ts": 1798368562
+  },
+  {
+    "hash": "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "ts": 1798368562
+  },
+  {
+    "hash": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "ts": 1798368562
   }
 ]

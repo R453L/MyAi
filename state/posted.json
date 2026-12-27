@@ -1,71 +1,5 @@
 [
   {
-    "hash": "f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "ts": 1797822134
-  },
-  {
-    "hash": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
-    "link": "https://huggingface.co/blog/smolswarm",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "ts": 1797852422
-  },
-  {
-    "hash": "0120d7b10525c15a1d22eadd0511ece36cf9c853094b4b302437638c505d22af",
-    "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
-    "title": "Building an MCP Client in Python from Scratch",
-    "ts": 1797852422
-  },
-  {
-    "hash": "e4c00fa66d5b73a9422a12db0053ec6633def7a1737ff1186ac39858e8932b60",
-    "link": "https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/",
-    "title": "Build a Lightweight LLM Evaluation Harness in Python",
-    "ts": 1797852422
-  },
-  {
-    "hash": "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "ts": 1797852422
-  },
-  {
-    "hash": "3b106f9eec1f6acdaa18c62f5cf88ec8eb168b827a188e8ec78279da21fd87be",
-    "link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
-    "title": "Anatomy of an LLM Serving Engine",
-    "ts": 1797852422
-  },
-  {
-    "hash": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "ts": 1797885308
-  },
-  {
-    "hash": "582c97c97744f1b8c61a5d2152cb23bda13e8436ee606ec53f593389ec2bb82e",
-    "link": "https://www.producthunt.com/products/descript",
-    "title": "Descript Expand Frame & Erase",
-    "ts": 1797914843
-  },
-  {
-    "hash": "3ef772314c74a45a4791fee1027312517c9a6a8c500e9826edb81bf0a6284425",
-    "link": "https://www.producthunt.com/products/raycast",
-    "title": "Raycast Agents",
-    "ts": 1797914843
-  },
-  {
-    "hash": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "ts": 1797975211
-  },
-  {
-    "hash": "b05d5c30734a26258296ef548ec2f098b51d1472bc8e48346cd1989107421463",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
-    "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
-    "ts": 1797998235
-  },
-  {
     "hash": "455f3f7bf5148451386f83dce95292590bf5baa52fcc24452562bc3d783e7419",
     "link": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
     "title": "Disaggregated Prefill and Decode",
@@ -250,5 +184,71 @@
     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
     "title": "Nano Banana 3 brings precise creative control to your images",
     "ts": 1798393103
+  },
+  {
+    "hash": "12e8114589503195689be4bdbfe172c3f82913b22975206784f048aefda4bb37",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "ts": 1798399586
+  },
+  {
+    "hash": "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "ts": 1798399586
+  },
+  {
+    "hash": "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "ts": 1798399586
+  },
+  {
+    "hash": "4a827bcadd8a6edf0138e8daa9c3928e6ce049d5a568097a2102860bf3643211",
+    "link": "https://news.ycombinator.com/item?id=51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "ts": 1798399586
+  },
+  {
+    "hash": "0d031580265256b359c716a0a6e5a4ed0a542719a8ed3eeb5da8c7a4010a0d83",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "ts": 1798399586
+  },
+  {
+    "hash": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
+    "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "ts": 1798399586
+  },
+  {
+    "hash": "3dfee51dbd73b060c5cb76ee6a88dcbf544381f74db7ee72cf2d16b56a0942bb",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "title": "Google got Gemini back to the frontier",
+    "ts": 1798399586
+  },
+  {
+    "hash": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "ts": 1798399586
+  },
+  {
+    "hash": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+    "link": "https://news.ycombinator.com/item?id=51050528",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "ts": 1798399586
+  },
+  {
+    "hash": "58adffbf5c40c0cfff2130eb97254c6680d242683c450c6eb154b231541c5138",
+    "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "title": "AI is worse for the climate than previously known",
+    "ts": 1798399586
+  },
+  {
+    "hash": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "ts": 1798399586
   }
 ]

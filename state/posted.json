@@ -1,11 +1,5 @@
 [
   {
-    "hash": "4cb6fdcf8e83cd8334b18026fd1333a2a48236bc5cb18480ae7b5c74ef8fd967",
-    "link": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
-    "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
-    "ts": 1798023977
-  },
-  {
     "hash": "6ea0db48146f494f496d3a16439513530cc930c30deab0eaa0ff290d33baa48b",
     "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
     "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
@@ -250,5 +244,11 @@
     "link": "https://openai.com/index/gpt-ada-physics",
     "title": "GPT-Ada helps physicists make progress on decades-old problems",
     "ts": 1798413832
+  },
+  {
+    "hash": "2889e1671b08483a39bd2288cb809f9f4fa6e6c8d9e36433976f679a2908889d",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "title": "AI in science: 5 existential questions, answered",
+    "ts": 1798429827
   }
 ]

@@ -1,23 +1,5 @@
 [
   {
-    "hash": "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "ts": 1798050234
-  },
-  {
-    "hash": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
-    "link": "https://openai.com/index/voyager",
-    "title": "Introducing OpenAI Voyager",
-    "ts": 1798070071
-  },
-  {
-    "hash": "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f",
-    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-    "title": "See the data behind our investigation of deaths at the border",
-    "ts": 1798085055
-  },
-  {
     "hash": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -250,5 +232,23 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
     "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
     "ts": 1798503716
+  },
+  {
+    "hash": "1a4080aa3c5732e06483cab8075b6a3b7aaaf02f667575bb173999b884f97fb2",
+    "link": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
+    "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+    "ts": 1798544978
+  },
+  {
+    "hash": "3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "ts": 1798544978
+  },
+  {
+    "hash": "e7a586ffbb3b68745b7872e3ffe41a6403b88c12aa19ad992f58edbc595e3e98",
+    "link": "https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/",
+    "title": "Building Least-Privilege AI Agents: Scoped Tool Permissions in Python",
+    "ts": 1798544978
   }
 ]

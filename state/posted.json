@@ -1,11 +1,5 @@
 [
   {
-    "hash": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "ts": 1798110923
-  },
-  {
     "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
     "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
     "title": "LLM Inference Engineering Roadmap",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/",
     "title": "Building Least-Privilege AI Agents: Scoped Tool Permissions in Python",
     "ts": 1798544978
+  },
+  {
+    "hash": "fcf2f6358d0f1da960cdec64d18c35e872d040d3e01b5b0ba4c6ff1d72f3295e",
+    "link": "https://arxiv.org/abs/2612.41689",
+    "title": "AfterSWE: What Coding Agents Leave Behind",
+    "ts": 1798572097
   }
 ]

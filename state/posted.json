@@ -1,11 +1,5 @@
 [
   {
-    "hash": "6ea0db48146f494f496d3a16439513530cc930c30deab0eaa0ff290d33baa48b",
-    "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
-    "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
-    "ts": 1798023977
-  },
-  {
     "hash": "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -250,5 +244,11 @@
     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
     "title": "AI in science: 5 existential questions, answered",
     "ts": 1798429827
+  },
+  {
+    "hash": "d766422cf6a4377d09d33bd18b83b340f38545fcff1d93d832adc59386e588f1",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
+    "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
+    "ts": 1798503716
   }
 ]

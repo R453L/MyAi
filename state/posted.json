@@ -1,29 +1,5 @@
 [
   {
-    "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "ts": 1798110923
-  },
-  {
-    "hash": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "ts": 1798110923
-  },
-  {
-    "hash": "9d345b9f0b5772c6a1602b473b25a2b21755fff5ae5629d6df258640fa76533c",
-    "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
-    "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
-    "ts": 1798110923
-  },
-  {
-    "hash": "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07",
-    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "ts": 1798135696
-  },
-  {
     "hash": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
     "link": "https://openai.com/index/introducing-gpt-live-1-2",
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -250,5 +226,29 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEhYZy0yT3g0dkowYmpTV211a1BPTUx4WVVKQlVXQ21FV1F5aU1oN1JGNkkwY2VCMkszS0R5NlhnOGNuRnY4Q2ZyM1Q1Rk1QQm1GVDlLbVRsWi1zSkRZNDVEcHg2R2FtY0ZnRXV3TkRfRTBYM01rSmYzRUpZUmx3TlBRQmo1MTB4RTBvQmN3?oc=5",
     "title": "Is artificial intelligence the new junk food? - Baltimore Sun",
     "ts": 1798592413
+  },
+  {
+    "hash": "b8d15c129b8995d54fb4d67d6bb7cdfff1b0c7ade9a8f12ab2e146aa4abe9cfa",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "ts": 1798629963
+  },
+  {
+    "hash": "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "ts": 1798629963
+  },
+  {
+    "hash": "fb816c975418b43703f78a085c307bda1b92f7b6dce44fb392c68d51dad7b712",
+    "link": "https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/",
+    "title": "5 Fine-Tuning Mistakes That Waste Your GPU Budget",
+    "ts": 1798629963
+  },
+  {
+    "hash": "6ea0db48146f494f496d3a16439513530cc930c30deab0eaa0ff290d33baa48b",
+    "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
+    "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+    "ts": 1798629963
   }
 ]

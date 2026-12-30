@@ -1,11 +1,5 @@
 [
   {
-    "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
-    "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
-    "title": "LLM Inference Engineering Roadmap",
-    "ts": 1798110923
-  },
-  {
     "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -250,5 +244,11 @@
     "link": "https://arxiv.org/abs/2612.41689",
     "title": "AfterSWE: What Coding Agents Leave Behind",
     "ts": 1798572097
+  },
+  {
+    "hash": "6ce396f964133e1991f92588314ce537842fee5e00b75b2ca992b570e8e08850",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEhYZy0yT3g0dkowYmpTV211a1BPTUx4WVVKQlVXQ21FV1F5aU1oN1JGNkkwY2VCMkszS0R5NlhnOGNuRnY4Q2ZyM1Q1Rk1QQm1GVDlLbVRsWi1zSkRZNDVEcHg2R2FtY0ZnRXV3TkRfRTBYM01rSmYzRUpZUmx3TlBRQmo1MTB4RTBvQmN3?oc=5",
+    "title": "Is artificial intelligence the new junk food? - Baltimore Sun",
+    "ts": 1798592413
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "ts": 1798156256
-  },
-  {
     "hash": "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -250,5 +244,11 @@
     "link": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
     "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
     "ts": 1798629963
+  },
+  {
+    "hash": "ec20092f3711ddfada3f3af4b7b42702c3b663911c471d80186411865eeff42f",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "ts": 1798656768
   }
 ]

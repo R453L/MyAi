@@ -1,11 +1,5 @@
 [
   {
-    "hash": "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "ts": 1798170477
-  },
-  {
     "hash": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
     "link": "https://huggingface.co/blog/hf-s3ream",
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -250,5 +244,11 @@
     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "ts": 1798656768
+  },
+  {
+    "hash": "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "ts": 1798677892
   }
 ]

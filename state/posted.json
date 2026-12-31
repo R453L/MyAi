@@ -1,29 +1,5 @@
 [
   {
-    "hash": "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "ts": 1798197300
-  },
-  {
-    "hash": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "ts": 1798197300
-  },
-  {
-    "hash": "f1351119253ae1871f986bb5ecd31ef6186f4cb9ea65b78ab23353721cb8bea1",
-    "link": "https://machinelearningmastery.com/continuous-batching-and-scheduling/",
-    "title": "Continuous Batching and Scheduling: An Introduction",
-    "ts": 1798197300
-  },
-  {
-    "hash": "9925f86878cd25f4169150a1a1534543e649fa6e482ce582f79b336c3559cd1b",
-    "link": "https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/",
-    "title": "Building a Multi-Agent Verification Loop in Python with Small Open Models",
-    "ts": 1798197300
-  },
-  {
     "hash": "6aa30f785d4a7dc835918b75c1c0fb940fb24d0bdb3ca071cf7adb1b34845dcf",
     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "title": "Accurate, robust transcription for real-world audio",
@@ -250,5 +226,29 @@
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "ts": 1798677892
+  },
+  {
+    "hash": "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "ts": 1798717478
+  },
+  {
+    "hash": "bc4461feb285fcbf88683818982359c8affe268b8c3982fbdd63d0ce18d51102",
+    "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+    "title": "LLM Inference Engineering Roadmap",
+    "ts": 1798717478
+  },
+  {
+    "hash": "e4c00fa66d5b73a9422a12db0053ec6633def7a1737ff1186ac39858e8932b60",
+    "link": "https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/",
+    "title": "Build a Lightweight LLM Evaluation Harness in Python",
+    "ts": 1798717478
+  },
+  {
+    "hash": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "ts": 1798717478
   }
 ]

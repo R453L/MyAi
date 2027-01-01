@@ -1,11 +1,5 @@
 [
   {
-    "hash": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "ts": 1798281819
-  },
-  {
     "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "ts": 1798804690
+  },
+  {
+    "hash": "ab514f9576452e7ef67893ae3cc21dfe957a1b990dcddbd5cb03a7ea4653d718",
+    "link": "https://arxiv.org/abs/2612.49305",
+    "title": "On the reliability of introspective self-reports in language models",
+    "ts": 1798831473
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "hash": "6aa30f785d4a7dc835918b75c1c0fb940fb24d0bdb3ca071cf7adb1b34845dcf",
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "title": "Accurate, robust transcription for real-world audio",
-    "ts": 1798221777
-  },
-  {
     "hash": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -250,5 +244,11 @@
     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "ts": 1798717478
+  },
+  {
+    "hash": "ee44b62c8b76728e7424e33debf5aee9cf22583b98bcc24b22a127c30b2695cc",
+    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "title": "This invisible light could make indoor air safer",
+    "ts": 1798765513
   }
 ]

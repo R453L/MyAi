@@ -1,11 +1,5 @@
 [
   {
-    "hash": "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "ts": 1798304784
-  },
-  {
     "hash": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -250,5 +244,11 @@
     "link": "https://arxiv.org/abs/2612.49305",
     "title": "On the reliability of introspective self-reports in language models",
     "ts": 1798831473
+  },
+  {
+    "hash": "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "title": "AI is coming up with math that even experts find strange",
+    "ts": 1798851622
   }
 ]

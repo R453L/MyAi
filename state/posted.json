@@ -1,11 +1,5 @@
 [
   {
-    "hash": "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "ts": 1798326859
-  },
-  {
     "hash": "1cc0345fc45a9f5e190ffebd9bf8149c78f331be49354ae798cb669205dc2ab6",
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -250,5 +244,11 @@
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "title": "AI is coming up with math that even experts find strange",
     "ts": 1798851622
+  },
+  {
+    "hash": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "ts": 1798887538
   }
 ]
